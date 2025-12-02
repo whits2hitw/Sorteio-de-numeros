@@ -1,0 +1,61 @@
+form {
+  & #numbers-input {
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 2.5rem;
+    gap: .75rem;
+
+    & label {
+      color: var(--content-secondary);
+      font-family: var(--ff-roboto-flex);
+      font-weight: var(--fw-bold);
+      font-size: var(--fs-xl);
+      
+
+    }
+  }
+
+  & #no-repeat {
+    margin-top: 1.25rem;
+    
+    & label {
+      color: var(--content-primary);
+      font-family:'Inter', sans-serif;
+      line-height: var(--lh-md);
+      font-size: 1.125rem;
+      font-weight: 300;
+      
+
+    }
+  }
+
+}
+
+
+input[type="number"] {
+  background-color: var(--bg-secondary);
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--ff-sora);
+  color: var(--content-primary);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-display-sm);
+  line-height: var(--lh-sm);
+  max-width: 5.375rem;
+  padding: .5rem .25rem;
+  text-align: center;
+
+}
+
+.input-group {
+  gap: .5rem;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

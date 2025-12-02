@@ -4,7 +4,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sorteio de números</title>
@@ -13,12 +13,52 @@
 
 
   <link
-    href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Mono:ital,wght@0,700;1,700&family=Sora:wght@100..800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Mono:ital,wght@0,700;1,700&family=Sora:wght@100..800&display=swap"
     rel="stylesheet">
+
 </head>
 
 <body>
+  <div class="main-content-wrapper">
+    <div id="main-logo" class="flex">
+      <img src="./assets/icons/numbers-icon.svg" alt="Ícone da Numbers">
+      <h2>NUMBERS</h2>
+    </div>
+    <div id="content-main" class="flex-column">
+      <div id="title-main" class="flex-column">
+        <h3>ONLINE - GRATUITO</h3>
+        <h1>SORTEADOR DE NÚMEROS</h1>
+      </div>
+      <div id="info-draw" class="flex-column">
+        <h2>QUERO SORTEAR:</h2>
+        <p>Defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e
+          fácil!</p>
+        <form class="flex-column">
+          <div id="numbers-input" class="grid">
+            <div class="input-group">
+              <label for="number-quantity">NÚMEROS</label>
+              <input type="number" id="number-quantity" min="1" class="input-box">
+            </div>
+            <div class="input-group">
+              <label for="number-quantity">DE</label>
+              <input type="number" id="number-quantity" min="1" class="input-box">
+            </div>
+            <div class="input-group">
+              <label for="number-quantity">DE</label>
+              <input type="number" id="number-quantity" min="1" class="input-box">
+            </div>
+          </div>
+          <div id="no-repeat">
+            <input type="checkbox" id="no-repeat-btn">
+            <label for="no-repeat-btn">Não repetir número</label>
+          </div>
+        </form>
 
+      </div>
+
+    </div>
+
+  </div>
 </body>
 
 </html>
