@@ -1,33 +1,52 @@
 form {
+  width: 19.9375rem;
+
   & #numbers-input {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     margin-top: 2.5rem;
     gap: .75rem;
 
-    & label {
-      color: var(--content-secondary);
-      font-family: var(--ff-roboto-flex);
-      font-weight: var(--fw-bold);
-      font-size: var(--fs-xl);
-      
 
-    }
   }
 
   & #no-repeat {
     margin-top: 1.25rem;
-    
     & label {
+      /* width: 5.375rem; */
       color: var(--content-primary);
-      font-family:'Inter', sans-serif;
+      font-family: 'Inter', sans-serif;
       line-height: var(--lh-md);
-      font-size: 1.125rem;
+      font-size: 1rem;
       font-weight: 300;
-      
+      gap: .5rem;
+      align-items: center;
+
 
     }
+
+
   }
 
+}
+
+input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+input[type="checkbox"]:checked+#checkbox-btn {
+  background-image: url(../assets/icons/checked-checkbox.svg);
+}
+
+#checkbox-btn {
+display: inline-block;
+background-image: url(../assets/icons/checkbox.svg);
+width: 1.875rem;
+height: 1.25rem;
+background-size: cover;
+cursor: pointer;
 }
 
 
@@ -41,21 +60,39 @@ input[type="number"] {
   font-weight: var(--fw-bold);
   font-size: var(--fs-display-sm);
   line-height: var(--lh-sm);
-  max-width: 5.375rem;
-  padding: .5rem .25rem;
+  width: 5.375rem;
+  padding: .25rem .5rem;
   text-align: center;
-
+  margin: 0;
 }
 
 .input-group {
-  gap: .5rem;
-  display: flex;
-  flex-direction: column;
-  /* align-items: center; */
+  width: 5.375rem;
+
+  & label {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    align-items: center;
+
+    & p {
+      color: var(--content-secondary);
+      font-family: var(--ff-roboto-flex);
+      font-weight: var(--fw-bold);
+      font-size: var(--fs-lg);
+      text-align: center;
+      display: inline-block;
+
+    }
+  }
+
 }
 
 input[type=number]::-webkit-inner-spin-button,
 input[type=number]::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
+
 }
+
+@media (width >=80em) {}

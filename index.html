@@ -36,26 +36,35 @@
         <form class="flex-column">
           <div id="numbers-input" class="grid">
             <div class="input-group">
-              <label for="number-quantity">NÚMEROS</label>
-              <input type="number" id="number-quantity" min="1" class="input-box">
+              <label>
+                <p>NÚMEROS</p>
+                <input type="number" id="number-quantity" min="1" class="input-box">
+              </label>
             </div>
             <div class="input-group">
-              <label for="number-quantity">DE</label>
-              <input type="number" id="number-quantity" min="1" class="input-box">
+              <label>
+                <p>DE</p>
+                <input type="number" id="min-number" min="1" class="input-box">
+              </label>
             </div>
             <div class="input-group">
-              <label for="number-quantity">DE</label>
-              <input type="number" id="number-quantity" min="1" class="input-box">
+              <label>
+                <p>DE</p>
+                <input type="number" id="max-number" min="1" class="input-box">
+              </label>
+
             </div>
           </div>
           <div id="no-repeat">
-            <input type="checkbox" id="no-repeat-btn">
-            <label for="no-repeat-btn">Não repetir número</label>
+            <label class="flex">
+              <input type="checkbox" id="no-repeat-btn">
+              <div id="checkbox-btn"></div>
+              <span>Não repetir número.</span>
+            </label>
           </div>
         </form>
 
       </div>
-
     </div>
 
   </div>

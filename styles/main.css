@@ -36,15 +36,16 @@
       line-height: var(--lh-md);
 
     }
-  }
-
-  & p {
+    & p:nth-child(2) {
     color: var(--content-tertiary);
     font-family: var(--ff-roboto-flex);
     font-size: var(--fs-md);
     font-weight: var(--fw-md);
     line-height: var(--lh-md);
   }
+  }
+
+  
 }
 
 
