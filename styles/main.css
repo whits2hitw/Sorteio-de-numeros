@@ -4,7 +4,7 @@
   & #title-main {
     gap: .5rem;
 
-    & h3 {
+    & h2 {
       background-image: linear-gradient(to right,
           var(--gradient-content));
       -webkit-background-clip: text;

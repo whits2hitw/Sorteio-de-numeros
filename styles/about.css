@@ -1,0 +1,46 @@
+#about-numbers {
+  margin-top: 5rem;
+  align-items: start;
+  gap: 2.25rem;
+
+}
+
+.info-group {
+  align-items: flex-start;
+  gap: .5rem;
+  & h3 {
+    font: unset;
+    color: var(--content-brand);
+    font-family: var(--ff-roboto-flex);
+    font-weight: var(--fw-md);
+    line-height: var(--lh-md);
+    font-size: var(--fs-md);
+  }
+
+  & p {
+    font: unset;
+    color: var(--content-secondary);
+    font-family: var(--ff-roboto-flex);
+    font-weight: var(--fw-md);
+    font-size: var(--fs-sm);
+    line-height: var(--lh-md);
+  }
+}
+
+#about-numbers-80em {
+  display: none;
+}
+
+
+@media (width >= 80em) {
+  #about-numbers-80em {
+    display: flex;
+    flex-direction: column;
+    margin-right: 7.625rem;
+    gap: 2.25rem;
+  }
+
+  #about-numbers {
+    display: none;
+  }
+}
