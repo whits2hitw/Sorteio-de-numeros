@@ -48,48 +48,63 @@
         </div>
       </div>
 
-      <div id="info-draw" class="flex-column">
-        <h2>QUERO SORTEAR:</h2>
-        <p>Defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e
-          fácil!</p>
-        <form class="flex-column">
-          <div id="numbers-input" class="grid">
-            <div class="input-group">
-              <label>
-                <p>NÚMEROS</p>
-                <div class="gradient-box">
-                  <input type="number" id="number-quantity" min="1" class="input-box">
-                </div>
-              </label>
-            </div>
-            <div class="input-group">
-              <label>
-                <p>DE</p>
-                <div class="gradient-box">
-                  <input type="number" id="min-number" min="1" class="input-box">
-                </div>
-              </label>
-            </div>
-            <div class="input-group">
-              <label>
-                <p>DE</p>
-                <div class="gradient-box">
-                  <input type="number" id="max-number" min="1" class="input-box">
-                </div>
-              </label>
+      <div id="info-draw " class="flex-column ">
+        <form class="flex-column" id="initial-form">
+          <div id="area-template" class="flex-column">
+            <h2>QUERO SORTEAR:</h2>
+            <p>Defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido
+              e
+              fácil!</p>
+            <div id="numbers-input" class="grid">
+              <div class="input-group">
+                <label>
+                  <p>NÚMEROS</p>
+                  <div class="gradient-box">
+                    <input type="number" id="number-quantity" min="1" class="input-box" required>
+                  </div>
+                </label>
+              </div>
+              <div class="input-group">
+                <label>
+                  <p>DE</p>
+                  <div class="gradient-box">
+                    <input type="number" id="min-number" min="1" class="input-box" required>
+                  </div>
+                </label>
+              </div>
+              <div class="input-group">
+                <label>
+                  <p>DE</p>
+                  <div class="gradient-box">
+                    <input type="number" id="max-number" min="1" class="input-box" required>
+                  </div>
+                </label>
 
+              </div>
             </div>
+            <div id="no-repeat">
+              <label class="flex">
+                <input type="checkbox" id="no-repeat-btn">
+                <div id="checkbox-btn"></div>
+                <span>Não repetir número.</span>
+              </label>
+            </div>
+            <button id="draw" type="submit" class="flex">
+              <span>SORTEAR</span>
+              <img src="./assets/icons/right-arrow.svg" alt="Seta para a direita.">
+            </button>
           </div>
-          <div id="no-repeat">
-            <label class="flex">
-              <input type="checkbox" id="no-repeat-btn">
-              <div id="checkbox-btn"></div>
-              <span>Não repetir número.</span>
-            </label>
+        </form>
+        <form class="flex-column disappear" id="results-form">
+          <div class="flex-column">
+            <h2>Resultado do sorteio</h2>
+            <h3>1º resultado</h3>
           </div>
-          <button id="draw" type="submit" class="flex">
-            <span>SORTEAR</span>
-            <img src="./assets/icons/right-arrow.svg" alt="Seta para a direita.">
+          <div id="show-results">
+          </div>
+          <button id="draw-again" type="submit" class="flex">
+            <span>SORTEAR NOVAMENTE</span>
+              <img src="./assets/icons/draw-again.svg" alt="Sortear novamente.">
           </button>
         </form>
         <div id="about-numbers" class="flex-column">

@@ -10,3 +10,7 @@
 .grid {
   display: grid;
 }
+
+.disappear {
+  display: none;
+}
