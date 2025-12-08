@@ -1,0 +1,38 @@
+.appear {
+  animation-name: fadeIn;
+    animation-duration: 2s;         /* A animação dura 2 segundos */
+    animation-delay: 1.4s;            /* Espera 2 segundos antes de começar */
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.dice-rotate {
+  animation: diceRotate 1.3s ease-out forwards;
+}
+
+.change-color {
+  animation: changeColor 2s 1s ease-out forwards;
+}
+
+.dice-disappear {
+  animation: diceDisappear 1s 2s ease-out forwards;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }to {
+    opacity: 1;
+  }
+}
+
+@keyframes diceRotate {
+  from {
+    transform: rotate(0deg);
+    background-color: var(--content-brand);
+  }to {
+    transform: rotate(720deg);
+    background-color: transparent;
+  }
+}
+
+

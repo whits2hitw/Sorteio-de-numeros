@@ -59,21 +59,56 @@ function showResults(drawedNumbers) {
   newAreaTemplate.classList.remove("disappear");
 
   // 2. Monta o HTML dos números sorteados
-  const NumbersHTML = drawedNumbers.map(num =>
-    // Cada número dentro de um span para fácil estilização
-    `<span class="random-numbers">${num}</span>`
-  ).join(' ');
+  // Limpa a área de resultados antes de adicionar novos números
+  showResultsArea.innerHTML = '';
 
-  showResultsArea.innerHTML = NumbersHTML;
+  // 2. Animação e Montagem do HTML dos números sorteados
+  drawedNumbers.forEach((num, index) => {
 
+    // Cria o elemento de div
+    const newDiv = document.createElement('div');
+
+    // Cria o elemento Span
+    const newSpan = document.createElement('span');
+    newSpan.textContent = num;
+
+
+    // Define classes iniciais
+    newSpan.classList.add('random-numbers',  'hidden-number');
+    newDiv.classList.add('dice');
+
+    // Define o atraso individual no estilo, que controla o efeito cascata 
+    newDiv.style.animationDelay = `${index * 0.1}s`;
+    // newSpan.style.animationDelay = `${index * 0.1}s`;
+
+    // Anexa ao DOM
+    showResultsArea.appendChild(newDiv);
+    newDiv.appendChild(newSpan);
+
+    // Inicia a Animação
+    void newDiv.offsetHeight;
+    void newSpan.offsetHeight;
+
+    // Aplica a classe que inicia a animação
+    newDiv.classList.add('dice-rotate');
+    newSpan.classList.add('appear');
+
+
+  });
+
+
+
+
+  //Lógica do botão "Sortear Novamente"
   const btnDrawAgain = document.getElementById("draw-again");
 
   if (btnDrawAgain) {
     btnDrawAgain.addEventListener('click', () => {
       newAreaTemplate.classList.add("disappear");
       areaTemplate.classList.remove("disappear");
-
-    })
+      // Limpar showResultsArea.innerHTML aqui não é estritamente necessário
+      // se showResults for chamado no próximo sorteio, mas pode ser feito.
+    });
   }
 
 }
